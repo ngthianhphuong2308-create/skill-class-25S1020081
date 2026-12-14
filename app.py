@@ -1,4 +1,4 @@
-HOC_PHI = 90000  # Thay bằng 10000 * (8+1)
+HOC_PHI = 20000  # Thay bằng 10000 * (1+1)
 
 lop = [
     {"ma": "L01", "ten": "Kỹ năng thuyết trình", "si_so": 2, "ds_sv": []},
